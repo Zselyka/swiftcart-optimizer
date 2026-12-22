@@ -1,5 +1,11 @@
 # `swiftcart-optimizer` — Model-S Sorting Proofs & Two-Tier Drone TSP Engine
 
+
+<!-- gkh-badges -->
+[![CI](https://github.com/Zselyka/swiftcart-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Zselyka/swiftcart-optimizer/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/Zselyka/swiftcart-optimizer?style=flat-square&color=1F4E79)](https://github.com/Zselyka/swiftcart-optimizer/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-374151.svg?style=flat-square)](./LICENSE) ![Python](https://img.shields.io/badge/Python-3.10%2B%20%7C%20Zero--Dep-3776AB?style=flat-square) [![Writeup](https://img.shields.io/badge/Case%20Study-khgan.com-1F4E79?style=flat-square)](https://khgan.com/writing/swiftcart-asymptotic-and-tsp-complexity/)
+
+> **Companion Technical Case Study**: [SwiftCart Sorting & NP-Hard Drone TSP Writeup](https://khgan.com/writing/swiftcart-asymptotic-and-tsp-complexity/) · **Security Policy**: [`SECURITY.md`](./SECURITY.md)
+
 A **zero-dependency** pure-Python 3 algorithmic engineering package implementing both halves of the SwiftCart logistics complexity audit:
 
 - **Part A (`swiftcart.sorting`)**: Exact Model-S primitive-operation instrumentation proving fixed-pass Bubble Sort's `Θ(n²)` best/worst collapse (`1,001,000×` comparison surge from `1k` to `1M`), 6-gate validated stable `Θ(n + k)` Counting Sort, and iterative Lomuto vs. Randomized 3-Way QuickSort diagnostics.
