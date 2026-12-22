@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiftcart-optimizer"
+version = "0.1.0"
+description = "Zero-dependency Python algorithmic engineering suite implementing Model-S sorting proofs, gated Theta(n+k) Counting Sort, and two-tier Drone Closed-Tour TSP optimization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gan Kai Hong" }]
+keywords = [
+    "algorithms",
+    "complexity",
+    "counting-sort",
+    "tsp",
+    "christofides",
+    "hungarian-algorithm",
+    "held-karp",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["swiftcart*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
